@@ -1,0 +1,13 @@
+|File Name|Room Numbers|Usability (1-10)|Comments|
+|---------+------------+----------------+--------|
+|aarak2.are|5600-5699|7|Part of Canon, overall well written, could use a better exit in some places|
+|abyss2.are|25000-25099|3|Lots of leading areas, some disappointing monster descriptions|
+|air.are|1000-1099|5|Directly connected to Midgaard, part of canon|
+|antharia.are|12300-12400|8|Well-written underwater city, lots of places to expand/update|
+|arachnos.are|6200-6399|7|Part of Canon, overall well written|
+|arcadia.are|12000-12157|7|City of the Fae, overall well written, could be expanded upon|
+|armagddn.are|14001-14199|2|Will not use, too religious|
+|astral.are|7700-7799|5|Directly connected to Midgaard, could change some of the exits to other planes (abyss?)|
+|battlerager.are|540-549|4|Small area, needs a lot of work to put into place, probably involving a quest|
+|blight.are|23001-24100|4|Large area, lots of duplicate area descriptions, needs some work but nice campaign/territory descriptions|
+|camelot.are|17300-17500|4||
