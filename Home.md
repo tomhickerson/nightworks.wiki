@@ -3,7 +3,7 @@ Welcome to the nightworks wiki!
 ## Areas
 On building areas for a Mud
 
-Area breakdown and review
+[Wiki for Areas](https://github.com/tomhickerson/nightworks/wiki/area-breakdown)
 
 ## Classes
 
