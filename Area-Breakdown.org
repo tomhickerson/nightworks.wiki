@@ -16,4 +16,4 @@ In the comments, I have mentioned if they deserve a place in the game, because t
 |camelot.are|17300-17500|4|Large area, nice campaign/territory descriptions, but where to fit it in the canon?|
 |canyon.are|9200-9299|6|Part of Canon, overall well written, linked to aarak2.are|
 |catacomb.are|2000-2099|6|Part of Canon? OK to use, but second time I've seen Excalibur mentioned in the items|
-|cells.are|15000-15099||Level 80-130? WTF guys|
+|cells.are|15000-15099|2|Level 80-130? WTF guys. Definitely needs a lot of rewriting|
