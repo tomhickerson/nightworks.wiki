@@ -1,6 +1,9 @@
+This is a first proofread of all the areas imported with the initial copy of the game.  Lots of grammar and spelling mistakes abound, and also raise a lot of questions about believability of the play (but of course it's a MUD, so most of us will 'just go with it').  Area-specific comments are below in the table.
+In the comments, I have mentioned if they deserve a place in the game, because they are a part of the DikuMUD 'canonical' world of Midgaard.  This is still open to debate and things will come and go as we review, add onto, and re-review area files.
+
 |File Name|Room Numbers|Usability (1-10)|Comments|
 |---------+------------+----------------+--------|
-|aarak2.are|5600-5699|7|Part of Canon, overall well written, could use a better exit in some places|
+|aarak2.are|5600-5699|6|Part of Canon, overall well written, could use a better exit in some places|
 |abyss2.are|25000-25099|3|Lots of leading areas, some disappointing monster descriptions|
 |air.are|1000-1099|5|Directly connected to Midgaard, part of canon|
 |antharia.are|12300-12400|8|Well-written underwater city, lots of places to expand/update|
@@ -10,4 +13,7 @@
 |astral.are|7700-7799|5|Directly connected to Midgaard, could change some of the exits to other planes (abyss?)|
 |battlerager.are|540-549|4|Small area, needs a lot of work to put into place, probably involving a quest|
 |blight.are|23001-24100|4|Large area, lots of duplicate area descriptions, needs some work but nice campaign/territory descriptions|
-|camelot.are|17300-17500|4||
+|camelot.are|17300-17500|4|Large area, nice campaign/territory descriptions, but where to fit it in the canon?|
+|canyon.are|9200-9299|6|Part of Canon, overall well written, linked to aarak2.are|
+|catacomb.are|2000-2099|6|Part of Canon? OK to use, but second time I've seen Excalibur mentioned in the items|
+|cells.are|15000-15099||Level 80-130? WTF guys|
