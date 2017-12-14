@@ -24,7 +24,7 @@ In the comments, I have mentioned if they deserve a place in the game, because t
 |coven.are|29120-29180|7|Overall well-written, has a small mystery inside of it|
 |dark2.are|14500-14599|7|The Dark Continent, not sure if it's canon but could be a jumping-off point to other adventures|
 |daycare.are|6600-6699|5|part of canon? Definitely a newbie area that every MUD player has seen|
-|divsouls.are|11600-11799|||
+|divsouls.are|11600-11799|7|part of canon? Feels like two areas put together in one, big area with lots of hi-level stuff|
 |draconia.are|2200-2299|||
 |dragon2.are|2400-2499|||
 |drakyri.are|11800-11949|||
