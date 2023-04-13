@@ -1,9 +1,9 @@
 This is a first proofread of all the areas imported with the initial copy of the game.  Lots of grammar and spelling mistakes abound, and also raise a lot of questions about believability of the play (but of course it's a MUD, so most of us will 'just go with it').  Area-specific comments are below in the table.
 In the comments, I have mentioned if they deserve a place in the game, because they are a part of the DikuMUD 'canonical' world of Midgaard.  This is still open to debate and things will come and go as we review, add onto, and re-review area files.
 Some options to create new area files not by hand include:
-* The [Mud area builder](https://github.com/mekane/MUD-Area-Builder)
-* The [Ackmud Visual Area Editor](https://avae.sourceforge.net/installation.html)
-* Also insightful is this [guide](https://www.legendsofkallisti.com/files/LoK-BuildersHandbook-v4.3.pdf) from Legends of Kallisti.
+- The [Mud area builder](https://github.com/mekane/MUD-Area-Builder)
+- The [Ackmud Visual Area Editor](https://avae.sourceforge.net/installation.html)
+- Also insightful is this [guide](https://www.legendsofkallisti.com/files/LoK-BuildersHandbook-v4.3.pdf) from Legends of Kallisti.
 
 |File Name|Room Numbers|Usability (1-10)|Comments|
 |---------+------------+----------------+--------|
