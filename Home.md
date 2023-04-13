@@ -1,7 +1,7 @@
 Welcome to the nightworks wiki!
 
 ## Areas
-On building areas for a Mud
+On building areas for a Mud.  Note that there is a good tutorial on how to do it by hand [here](https://github.com/tomhickerson/nightworks/blob/master/doc/merc/area.txt).
 
 [Areas breakdown and comments](https://github.com/tomhickerson/nightworks/wiki/area-breakdown)
 
