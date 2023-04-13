@@ -33,3 +33,6 @@ In the comments, I have mentioned if they deserve a place in the game, because t
 |dwarven.are|6500-6599|||
 |dylan.are|9100-9199|||
 |eastern.are|5000-5099|||
+|faeriering.are|29101-29114|||
+|firetop2.are|5735-5835|||
+|freeport.are|29201-29276|||
