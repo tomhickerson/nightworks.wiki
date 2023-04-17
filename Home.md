@@ -8,3 +8,5 @@ On building areas for a Mud.  Note that there is a good tutorial on how to do it
 ## Classes
 
 ## Races
+
+## Quests
