@@ -40,3 +40,9 @@ Some options to create new area files not by hand include:
 |faeriering.are|29101-29114|||
 |firetop2.are|5735-5835|||
 |freeport.are|29201-29276|||
+|galaxy.are|9300-9399|||
+|gerghim2.are|7500-7699|||
+|gnome.are|1500-1599|||
+|grave.are|3600-3699|||
+|group.are|NA|||
+|grove.are|8900-8999|||
