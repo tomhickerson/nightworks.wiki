@@ -46,3 +46,7 @@ Some options to create new area files not by hand include:
 |grave.are|3600-3699|||
 |group.are|NA|||
 |grove.are|8900-8999|||
+|gstrong.are|29000-29099|||
+|gtown.are|8100-8200|||
+|haon.are|6000-6199|||
+|help.are|NA|||
