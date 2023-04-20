@@ -50,3 +50,4 @@ Some options to create new area files not by hand include:
 |gtown.are|8100-8200|||
 |haon.are|6000-6199|||
 |help.are|NA|||
+|hitower.are|1300-1499|||
