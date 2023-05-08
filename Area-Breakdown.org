@@ -65,13 +65,10 @@ Some options to create new area files not by hand include:
 |lioncastle.are|500-510|||
 |mahntor.are|2300-2399|||
 |marsh.are|8300-8399|||
-|mera1.are|8000-8099|||
+|mega1.are|8000-8099|||
 |midennir.are|3500-3599|||
 |midgaard.are|3000-3399|||
 |mirkwd2.are|8800-8899|||
-|mirror.are|5300-5399|||
-|mirror2.are|19000-19200|||
-|mobfact.are|9400-9499|||
 |mirror.are|5300-5399|||
 |mirror2.are|19000-19200|||
 |mobfact.are|9400-9499|||
