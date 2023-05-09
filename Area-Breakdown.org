@@ -72,9 +72,9 @@ Some options to create new area files not by hand include:
 |mirror.are|5300-5399|||
 |mirror2.are|19000-19200|||
 |mobfact.are|9400-9499|||
-|nation.are||||
-|newbie2.are||||
-|newthalos.are||||
+|nation.are|9901-9999|||
+|newbie2.are|18600-18699|||
+|newthalos.are|9500-9799|||
 |nightworks.are|NA|||
-|nirvana.are||||
-|ofcol.are|5500 5599|||
+|nirvana.are|9000-9099|||
+|ofcol.are|5500-5599|||
