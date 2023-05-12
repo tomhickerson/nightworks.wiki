@@ -83,3 +83,8 @@ Some options to create new area files not by hand include:
 |plains.are|300-399|||
 |prison.are|32000-32100|||
 |proto.are|NA||Prototype area for use in building other areas|
+|pyramid.are|8700-8799|||
+|quifael.are|6900-6999|||
+|redferne.are|7900-7999|||
+|ruler.are|510-519|||
+|ryzen2.are|22000-22049|||
