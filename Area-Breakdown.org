@@ -93,3 +93,8 @@ Some options to create new area files not by hand include:
 |shalafi.are|530-539|||
 |shire.are|1100-1199|||
 |smurf.are|100-199|||
+|social.are|NA|||
+|solace.are|10200-10400|||
+|spirriv.are|20000-20099|2||
+|townn.are|31000-31400|||
+|townn2.are|31200-31400|||
