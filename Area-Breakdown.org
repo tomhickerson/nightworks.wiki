@@ -98,3 +98,8 @@ Some options to create new area files not by hand include:
 |spirriv.are|20000-20099|2||
 |townn.are|31000-31400|||
 |townn2.are|31200-31400|||
+|thalos.are|5200 5299|||
+|titan.are|18000 18150|||
+|tohell.are|10400 10599|||
+|tree.are|2900 2999|||
+|troll.are|2800 2899|||
