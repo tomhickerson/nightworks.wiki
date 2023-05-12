@@ -78,3 +78,8 @@ Some options to create new area files not by hand include:
 |nightworks.are|NA|||
 |nirvana.are|9000-9099|||
 |ofcol.are|5500-5599|||
+|ofcol2.are|600-699|||
+|olympus.are|900-999|||
+|plains.are|300-399|||
+|prison.are|32000-32100|||
+|proto.are|NA||Prototype area for use in building other areas|
