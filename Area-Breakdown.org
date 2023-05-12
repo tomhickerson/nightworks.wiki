@@ -88,3 +88,8 @@ Some options to create new area files not by hand include:
 |redferne.are|7900-7999|||
 |ruler.are|510-519|||
 |ryzen2.are|22000-22049|||
+|school.are|3700-3799|||
+|sewer.are|7000-7499|||
+|shalafi.are|530-539|||
+|shire.are|1100-1199|||
+|smurf.are|100-199|||
