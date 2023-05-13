@@ -98,8 +98,20 @@ Some options to create new area files not by hand include:
 |spirriv.are|20000-20099|2||
 |townn.are|31000-31400|||
 |townn2.are|31200-31400|||
-|thalos.are|5200 5299|||
-|titan.are|18000 18150|||
-|tohell.are|10400 10599|||
-|tree.are|2900 2999|||
-|troll.are|2800 2899|||
+|thalos.are|5200-5299|5|Classic Canon|
+|titan.are|18000-18150|||
+|tohell.are|10400-10599|||
+|tree.are|2900-2999|||
+|trollden.are|2800 2899|||
+|troy.are|29500-29600|||
+|under2.are|16000-16300|||
+|unholy.are|30800-30900|||
+|valley.are|7800-7899|||
+|villa.are|24100-24200|||
+|warkeep.are|15700-15750|||
+|weed.are|30230-30270|||
+|westland.are|10000-10050|||
+|white.are|10701-10873|||
+|wyvern.are|1600-1799|||
+|zoo3.are|8200-8299|||
+|zoology.are|400-499|||
