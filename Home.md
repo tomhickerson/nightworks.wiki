@@ -6,6 +6,7 @@ On building areas for a Mud.  Note that there is a good tutorial on how to do it
 [Areas breakdown and comments](https://github.com/tomhickerson/nightworks/wiki/area-breakdown)
 
 ## Classes
+Possible other classes to add are here at [ResortMUD](https://github.com/DikuMUDOmnibus/ResortMUD/tree/master/classes).
 
 ## Races
 
