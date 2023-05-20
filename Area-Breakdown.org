@@ -72,6 +72,8 @@ Some options to create new area files not by hand include:
 |mirror.are|5300-5399|||
 |mirror2.are|19000-19200|||
 |mobfact.are|9400-9499|||
+|moria.are|3900-4199|||
+|mtdoom.are|14700-14850|||
 |nation.are|9901-9999|||
 |newbie2.are|18600-18699|||
 |newthalos.are|9500-9799|||
