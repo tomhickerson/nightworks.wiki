@@ -1,4 +1,5 @@
 ### How do I generate a random roll in the game?
+If you take a look at `DB.java`, you'll see where the random numbers are generated: use `number_range(x, y)` and `number_percent()` for most of your work and you should be fine.
 
 ### How is player data stored?
 Player data is stored in a directory created upon startup, lib/players.  
