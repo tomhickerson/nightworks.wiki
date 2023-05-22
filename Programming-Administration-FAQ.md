@@ -10,6 +10,11 @@ Once the game is started and a player logs in, the data is stored in an object c
 
 ### How do I modify the message of the day, custom greetings, etc?
 
+### How do I add or modify text colors in the messages?
+Essentially we've coopted the `{` symbol, so if you see some text like `{Wwhite words{x`, for example, that changes the text to bright white color with the `{W`, and then back to default with the `{x`.
+
+To add new colors, check out `Telnet.java`, and a helpful resource has been this text on [ANSI codes](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797) in general.
+
 ### How do I create a new area or room in the game?
 
 ### How do I create an admin user for the game?
