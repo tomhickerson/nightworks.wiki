@@ -30,7 +30,7 @@ Some options to create new area files not by hand include:
 |dark2.are|14500-14599|7|The Dark Continent, not sure if it's canon but could be a jumping-off point to other adventures|
 |daycare.are|6600-6699|5|part of canon? Definitely a newbie area that every MUD player has seen|
 |divsouls.are|11600-11799|7|part of canon? Feels like two areas put together in one, big area with lots of hi-level stuff|
-|draconia.are|2200-2299|||
+|draconia.are|2200-2299|6|OK but coould use some rewriting|
 |dragon2.are|2400-2499|||
 |drakyri.are|11800-11949|||
 |dream.are|8600-8699|||
@@ -53,27 +53,27 @@ Some options to create new area files not by hand include:
 |help.are|NA|||
 |hitower.are|1300-1499|||
 |hood.are|2100-2199|||
-|hunter.are|570-579|||
+|hunter.are|570-579|4|small area for factions or clans|
 |immort.are|1200-1299|||
-|invader.are|560-569|||
+|invader.are|560-569|4|small area for factions or clans|
 |isles.are|17000-17300|||
 |jher.are|32700-32725|||
 |king2.are|15200-15299|||
-|knightcastle.are|520-529|||
+|knightcastle.are|520-529|4|small area for factions or clans|
 |lich.are|29350-29399|||
-|limbo.are|0-99|||
-|lioncastle.are|500-510|||
+|limbo.are|0-99|5|few areas, mostly stock monsters and quest items are here|
+|lioncastle.are|500-510|4|small area for factions or clans|
 |mahntor.are|2300-2399|||
 |marsh.are|8300-8399|||
 |mera1.are|8000-8099|||
 |midennir.are|3500-3599|||
-|midgaard.are|3000-3399|||
+|midgaard.are|3000-3399|7|main city, mega-area|
 |mirkwd2.are|8800-8899|||
 |mirror.are|5300-5399|||
 |mirror2.are|19000-19200|||
 |mobfact.are|9400-9499|||
 |moria.are|3900-4199|||
-|mtdoom.are|14700-14850|||
+|mtdoom.are|14700-14850|5|Not tolkien as I had originally thought. many repeating area descs, lots of descs of monsters in rooms|
 |nation.are|9901-9999|||
 |newbie2.are|18600-18699|||
 |newthalos.are|9500-9799|||
