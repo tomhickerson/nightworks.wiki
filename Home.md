@@ -9,5 +9,7 @@ On building areas for a Mud.  Note that there is a good tutorial on how to do it
 Possible other classes to add are here at [ResortMUD](https://github.com/DikuMUDOmnibus/ResortMUD/tree/master/classes).
 
 ## Races
+There are lots of player races to go around already, but some others could be added in the future.
 
 ## Quests
+Until now, the questing system was very simple; go to the Questor and get a quest for either a) killing a mob, or b) finding an object.  I'm working to add more quests and types of quests.  Stay tuned for a FAQ sometime soon.
