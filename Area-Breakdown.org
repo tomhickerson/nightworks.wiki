@@ -6,6 +6,7 @@ Some options to create new area files not by hand include:
 - The [[https://avae.sourceforge.net/installation.html][Ackmud Visual Area Editor]]
 - Also insightful is this [[https://www.legendsofkallisti.com/files/LoK-BuildersHandbook-v4.3.pdf][guide]] from Legends of Kallisti.
 - Also interesting is [[https://github.com/ozgyilmaz/Anatolia-MUD-area-to-JSON-converter][Anatolia MUD area to JSON converter]]
+- For reference is [[https://www.realmsofdespair.com/smaug/herne/smaug/mech-build.html][Herne's SMAUG Building Pages]]
 
 |File Name|Room Numbers|Usability (1-10)|Comments|
 |---------+------------+----------------+--------|
